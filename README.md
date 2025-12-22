@@ -1,4 +1,4 @@
-# Networking
+# Networking Basic Knowledge
 🌐 Networking Fundamentals Course
 
 This repository contains a full collection of 34 video lectures that explain computer networking from the ground up.
